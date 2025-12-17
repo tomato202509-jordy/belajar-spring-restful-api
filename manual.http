@@ -1,0 +1,116 @@
+### register
+POST http://localhost:8080/api/users
+Accept: application/json
+Content-Type: application/json
+
+{
+  "username": "khannedy",
+  "password": "rahasia",
+  "name": "Eko Kurniawan"
+}
+
+### login
+POST http://localhost:8080/api/auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+  "username": "khannedy",
+  "password": "rahasia"
+}
+
+### get user
+GET http://localhost:8080/api/users/current
+Accept: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+### Update User
+PATCH http://localhost:8080/api/users/current
+Accept: application/json
+Content-Type: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+{
+  "name": "Eko Kurniawan Khannedy"
+}
+
+### Create Contact
+POST http://localhost:8080/api/contacts
+Accept: application/json
+Content-Type: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+{
+  "firstName": "Budi",
+  "lastName": "Nugraha",
+  "email": "budi@example.com",
+  "phone": "123123123123"
+}
+
+### Search Contact
+GET http://localhost:8080/api/contacts
+Accept: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+### Get Contact
+GET http://localhost:8080/api/contacts/d10f3760-329d-48ab-85b5-79c42d802762
+Accept: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+### Update Contact
+PUT http://localhost:8080/api/contacts/d10f3760-329d-48ab-85b5-79c42d802762
+Accept: application/json
+Content-Type: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+{
+  "firstName": "BudiBaru",
+  "lastName": "NugrahaBaru",
+  "email": "budibaru@example.com",
+  "phone": "123123123123"
+}
+
+### Remove Contact
+DELETE http://localhost:8080/api/contacts/d10f3760-329d-48ab-85b5-79c42d802762
+Accept: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+### Add Address
+POST http://localhost:8080/api/contacts/d10f3760-329d-48ab-85b5-79c42d802762/addresses
+Accept: application/json
+Content-Type: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+{
+  "street": "Jalan",
+  "city": "Jakarta",
+  "province": "DKI Jakarta",
+  "country": "Indonesia",
+  "postalCode": "123123"
+}
+
+### List Addresses
+GET http://localhost:8080/api/contacts/d10f3760-329d-48ab-85b5-79c42d802762/addresses
+Accept: application/json
+Content-Type: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+### Update Address
+PUT http://localhost:8080/api/contacts/d10f3760-329d-48ab-85b5-79c42d802762/addresses/075b3b0a-3338-41be-9d79-45a830d7b603
+Accept: application/json
+Content-Type: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
+
+{
+  "street": "JalanBaru",
+  "city": "Jakarta",
+  "province": "DKI Jakarta",
+  "country": "Indonesia",
+  "postalCode": "123123"
+}
+
+### Delete Address
+DELETE http://localhost:8080/api/contacts/d10f3760-329d-48ab-85b5-79c42d802762/addresses/075b3b0a-3338-41be-9d79-45a830d7b603
+Accept: application/json
+Content-Type: application/json
+X-API-TOKEN: 7d274684-9fc3-416f-bd2f-a5cbdf312622
